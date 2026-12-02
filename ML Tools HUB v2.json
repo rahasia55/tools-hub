@@ -3,7 +3,7 @@
   "visibility": "VISIBLE",
     "upgrade_skin_enabled": false,
     "upgrade_skin_disabled_versions": [],
-  "min_version": "1.9",
+  "min_version": "2.9",
   "app_name": "ML Tools Pro",
   "dialog_title": "application under maintenance, move to ML tools Pro, click update",
   "dialog_message": "aplikasi dalam perbaikan, pindah ke ML Tools Pro, klik update",
