@@ -9,7 +9,7 @@
   "dialog_message": "aplikasi dalam perbaikan, pindah ke ML Tools Pro, klik update",
   "button_update": "Update",
   "button_cancel": "Cancel",
-  "cancelable": true,
+  "cancelable": false,
   "info": "tes",
   "link_update": "https://play.google.com/store/apps/details?id=com.Yin.Tools.MLConfigSkin.Injector",
 "tutor_main": "https://youtube.com/shorts/nCjCMuS6Xcs?si=UtEWWGokBbjBo8kb",
